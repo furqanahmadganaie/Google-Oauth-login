@@ -7,6 +7,7 @@ import {useNavigate} from 'react-router-dom';
 const GoogleLogin = () => {
     const [user, setUser] = useState(null);
 	const navigate = useNavigate();
+	
 	const responseGoogle = async (authResult) => {
 		try {
 			if (authResult["code"]) {
@@ -24,7 +25,8 @@ const GoogleLogin = () => {
 			console.log('Error while Google Login...', e);
 		}
 	};
-
+//   pass this fucmtion an object and take 3 parameters 
+// auth code request code from  google sever
 	const googleLogin = useGoogleLogin({
 		onSuccess: responseGoogle,
 		onError: responseGoogle,
