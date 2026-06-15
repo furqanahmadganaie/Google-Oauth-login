@@ -1,0 +1,13 @@
+ first off  all go to google console 
+console.cloud.google.com 
+create a project  
+noe select the project 
+api and seveices 
+oauth consent  the  create and app name 
+  scopes define email and profile 
+  now back to dashbaord   and go credentails and get the client id  secret 
+  create credentials thts is oauth   
+   and then configure 
+    authorised javascript  origin means give the frontend sever link ( localhost:5173 ) iss pai temprar code ayega 
+     now creaate the auth and download the json 
+     install all required dependenciest axios to coll the api , reat0oauth/google 
